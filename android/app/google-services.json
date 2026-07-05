@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "453721489427",
+    "firebase_url": "https://coffee-contact-form-default-rtdb.firebaseio.com",
+    "project_id": "coffee-contact-form",
+    "storage_bucket": "coffee-contact-form.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:453721489427:android:63c6442a27ae2589093fe6",
+        "android_client_info": {
+          "package_name": "com.example.foodapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD17ZhCjjg4K3gsSSsrBv-m7JVi-MkAArE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
